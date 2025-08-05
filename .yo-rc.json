@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.14.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "spfx-practice",
+    "libraryId": "6fecbd1c-bb59-4be3-b216-2138f4b7789b",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx practice",
+    "solutionShortDescription": "spfx practice description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
